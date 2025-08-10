@@ -1,1 +1,1 @@
-{"test": {"input": "007e0888177b960de73329d7492d3709", "circ": "eab475066cd7e86da4b76f7c248d780e", "ref": "bde21d891c781174c2d4f4f8c876eed0", "piperef": "a9c79113e952046ac3baa0f8673622aa"}}
+{"test": {"input": "007e0888177b960de73329d7492d3709", "circ": "eab475066cd7e86da4b76f7c248d780e", "ref": "bde21d891c781174c2d4f4f8c876eed0", "piperef": "a9c79113e952046ac3baa0f8673622aa"}, "rtest": {"input": "35c0368c55895eae31005e95b34e9205", "circ": "28cbcdc7d259321e54eb15dee2622d82", "ref": "f5d763fd7006a78e6fe30d1252f85c6d", "piperef": "5dcb9d6b70d5f09f936787d2d6dabc46"}}
